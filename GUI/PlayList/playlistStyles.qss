@@ -1,0 +1,15 @@
+QPushButton#colletcButton{
+border-image:url(:/res/playlist/collect.png);
+}
+
+QPushButton#colletcButton:hover{
+border-image:url(:/res/playlist/collect_hover.png);
+}
+
+QPushButton#clearButton{
+border-image:url(:/res/playlist/clear.png);
+}
+
+QPushButton#clearButton:hover{
+border-image:url(:/res/playlist/clear_hover.png);
+}

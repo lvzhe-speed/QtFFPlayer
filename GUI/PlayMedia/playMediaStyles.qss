@@ -1,0 +1,157 @@
+
+QPushButton{
+min-width:24px;
+min-Height:24px;
+}
+
+QPushButton#playMusicBtn{
+min-width:40px;
+min-Height:40px;
+}
+
+QPushButton#playListButton{
+min-width:20px;
+min-Height:20px;
+}
+
+QPushButton#volumeButton{
+min-width:20px;
+min-Height:20px;
+}
+
+QPushButton#likeBtn{
+min-width:20px;
+min-Height:20px;
+}
+QPushButton#playModeButton{
+min-width:20px;
+min-Height:20px;
+}
+
+QPushButton#playMusicBtn {
+
+border-image:url(:/res/playMedia/outline_play.png);
+}
+
+QPushButton#playMusicBtn:hover {
+
+border-image:url(:/res/playMedia/outline_play_hover.png);
+}
+
+QPushButton#playMusicBtn:checked {
+
+border-image:url(:/res/playMedia/outline_pause.png);
+}
+
+QPushButton#nextMusicBtn {
+border-image:url(:/res/playMedia/outline_next.png);
+}
+
+QPushButton#nextMusicBtn:hover {
+border-image:url(:/res/playMedia/outline_next_hover.png);
+}
+
+QPushButton#lastMusicBtn {
+border-image:url(:/res/playMedia/outline_previous.png);
+}
+
+QPushButton#lastMusicBtn:hover {
+border-image:url(:/res/playMedia/outline_previous_hover.png);
+}
+
+QPushButton#likeBtn{
+border-image:url(:/res/playMedia/btn_favorite_no.png);
+}
+
+QPushButton#likeBtn:checked{
+border-image:url(:/res/playMedia/btn_favorite_yes.png);
+}
+
+QPushButton#playModeButton{
+border-image:url(:/res/playMedia/btn_listcircle1.png);
+}
+
+QPushButton#playModeButton:hover{
+border-image:url(:/res/playMedia/btn_listcircle2.png);
+}
+
+QPushButton#volumeButton{
+border-image:url(:/res/playMedia/btn_volume1.png);
+}
+
+QPushButton#volumeButton:hover{
+border-image:url(:/res/playMedia/btn_volume2.png);
+}
+
+QPushButton#playListButton{
+border-image:url(:/res/playMedia/btn_menu1.png);
+}
+
+QPushButton#playListButton:hover{
+border-image:url(:/res/playMedia/btn_menu2.png);
+}
+
+QPushButton#lyricButton{
+border-image:url(:/res/playMedia/lyric.png);
+}
+
+QPushButton#lyricButton:hover{
+border-image:url(:/res/playMedia/lyric_hover.png);
+}
+
+
+QPushButton#colletcButton{
+border-image:url(:/res/playMedia/collect.png);
+}
+
+QPushButton#colletcButton:hover{
+border-image:url(:/res/playMedia/collect_hover.png);
+}
+
+QPushButton#downloadButton{
+border-image:url(:/res/playMedia/download.png);
+}
+
+QPushButton#downloadButton:hover{
+border-image:url(:/res/playMedia/download_hover.png);
+}
+
+QPushButton#colletcButton{
+min-width:10px;
+min-Height:10px;
+}
+
+QPushButton#downloadButton{
+min-width:10px;
+min-Height:10px;
+}
+mySlider::groove:horizontal {
+border: 0px solid #bbb;
+}
+
+mySlider::sub-page:horizontal {
+
+background: rgb(255,0,0);
+
+border-radius: 2px;
+
+margin-top:8px;
+
+margin-bottom:8px;
+
+}
+
+
+mySlider::add-page:horizontal {
+
+background: rgb(127,127, 127);
+
+border: 0px solid #777;
+
+border-radius: 2px;
+
+margin-top:9px;
+
+margin-bottom:9px;
+}
+ 
